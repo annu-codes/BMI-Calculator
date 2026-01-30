@@ -1,0 +1,70 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin:0;
+    padding:0;
+
+}
+.navbar{
+    background-color: rgba(223, 218, 213, 0.623);
+    padding:15px;
+    margin: 0;
+
+    
+
+}
+.navbar a{
+    padding: 8px 20px;
+    margin:280px;
+    text-decoration: none;
+    color:blue;
+    font-weight: bold;
+    border:none ;
+    width: 30px;
+    border-radius: 2px;
+    box-shadow: 10px;
+
+
+
+
+
+
+}
+h1{
+    padding: 10px;
+    margin:5px;
+    text-align: center;
+    justify-content: center;
+
+
+}
+input[type="number"]{
+    width:125px;
+    padding:4px;
+    margin:10px;
+    border:2px solid #082009;
+    border-radius: 3px;
+    font-size: 16px;
+    outline:none;
+
+
+}
+button{
+    background-color: #e6ece7;
+    color:black;
+    padding:10px;
+    margin:14px;
+    border-radius: 5px;
+    width:200px;
+    text-align: center;
+    font-size:20px;
+    cursor:pointer;
+    font-weight: 2px;
+
+}
+
+
+
+
+
+
